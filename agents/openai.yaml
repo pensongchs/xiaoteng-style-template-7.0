@@ -1,0 +1,4 @@
+interface:
+  display_name: "小滕视频风格 7.0 模板"
+  short_description: "反PPT五赛道引擎＋30款多图MG模块＋按文案多生图＋律动开场激昂片尾＋字幕3.0"
+  default_prompt: "请使用 $xiaoteng-style-template-7-0 把这个口播音频做成 16:9 风格7.0视频（片头片尾无人物、保留点赞关注按钮、开头带节奏片尾激昂升华）。"

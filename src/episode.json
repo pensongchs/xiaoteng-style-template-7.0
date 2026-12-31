@@ -1,0 +1,663 @@
+{
+  "schemaVersion": "7.0.0",
+  "episodeId": "demo_template_7_0_showcase",
+  "title": "小滕视频风格 7.0 模板 · 标杆示范",
+  "fps": 30,
+  "totalFrames": 900,
+  "isDemo": true,
+  "brand": {
+    "name": "",
+    "tagline": "拒绝 PPT 堆砌 · 让每一帧都讲清逻辑",
+    "openingBadge": "TEMPLATE 7.0 · 五赛道反重复视觉引擎"
+  },
+  "audio": {
+    "polishVoice": true,
+    "audioDrops": [
+      {
+        "startFrame": 688,
+        "endFrame": 716,
+        "db": 12,
+        "label": "核心因果停顿抽离"
+      }
+    ],
+    "bgmStages": [
+      {
+        "startSec": 0,
+        "endSec": 10,
+        "track": "urban_groove",
+        "offsetSec": 0,
+        "gain": 0.22,
+        "label": "现代节奏律动开场"
+      },
+      {
+        "startSec": 10,
+        "endSec": 23.5,
+        "track": "driving_strings",
+        "offsetSec": 8,
+        "gain": 0.2,
+        "label": "中段推进与逻辑拆解"
+      },
+      {
+        "startSec": 23.5,
+        "endSec": 30,
+        "track": "epic_uplift",
+        "offsetSec": 20,
+        "gain": 0.25,
+        "label": "激昂电子交响升华片尾"
+      }
+    ],
+    "sfxEvents": [
+      {
+        "frame": 4,
+        "cat": "cinematic_riser",
+        "gain": 0.72,
+        "note": "开场斜切对决起势"
+      },
+      {
+        "frame": 18,
+        "cat": "bass_drop",
+        "gain": 0.9,
+        "note": "双图对决重低音落拍"
+      },
+      {
+        "frame": 62,
+        "cat": "drum_stamp",
+        "gain": 0.78,
+        "note": "反差印章砸落"
+      },
+      {
+        "frame": 148,
+        "cat": "fast_swoosh",
+        "gain": 0.68,
+        "note": "转场进光学标图舞台"
+      },
+      {
+        "frame": 172,
+        "cat": "glass_tick",
+        "gain": 0.74,
+        "note": "靶点1"
+      },
+      {
+        "frame": 204,
+        "cat": "glass_tick",
+        "gain": 0.74,
+        "note": "靶点2"
+      },
+      {
+        "frame": 234,
+        "cat": "glass_tick",
+        "gain": 0.74,
+        "note": "靶点3"
+      },
+      {
+        "frame": 282,
+        "cat": "camera_zoom",
+        "gain": 0.78,
+        "note": "画中画拉焦推进"
+      },
+      {
+        "frame": 310,
+        "cat": "paper_flip",
+        "gain": 0.76,
+        "note": "侧滑分页展开"
+      },
+      {
+        "frame": 344,
+        "cat": "pop_bubble",
+        "gain": 0.64,
+        "note": "要点1"
+      },
+      {
+        "frame": 374,
+        "cat": "pop_bubble",
+        "gain": 0.64,
+        "note": "要点2"
+      },
+      {
+        "frame": 418,
+        "cat": "whoosh_air",
+        "gain": 0.68,
+        "note": "切入三图手风琴画廊"
+      },
+      {
+        "frame": 432,
+        "cat": "card_deal",
+        "gain": 0.76,
+        "note": "手风琴图1聚焦"
+      },
+      {
+        "frame": 468,
+        "cat": "card_deal",
+        "gain": 0.76,
+        "note": "手风琴图2聚焦"
+      },
+      {
+        "frame": 502,
+        "cat": "card_deal",
+        "gain": 0.76,
+        "note": "手风琴图3聚焦"
+      },
+      {
+        "frame": 538,
+        "cat": "gear_lock",
+        "gain": 0.74,
+        "note": "切入180°精密表盘"
+      },
+      {
+        "frame": 602,
+        "cat": "alert_buzz",
+        "gain": 0.76,
+        "note": "表盘指针冲入警戒红区"
+      },
+      {
+        "frame": 658,
+        "cat": "magic_sweep",
+        "gain": 0.74,
+        "note": "切入发光因果链"
+      },
+      {
+        "frame": 698,
+        "cat": "vault_lock",
+        "gain": 0.85,
+        "note": "红闸拦截风险支路"
+      },
+      {
+        "frame": 763,
+        "cat": "sub_boom",
+        "gain": 0.88,
+        "note": "激昂片尾重鼓落版"
+      },
+      {
+        "frame": 818,
+        "cat": "mouse_click",
+        "gain": 0.82,
+        "note": "光标点击点赞收藏"
+      },
+      {
+        "frame": 820,
+        "cat": "chime_ok",
+        "gain": 0.82,
+        "note": "点赞确认提示音"
+      },
+      {
+        "frame": 850,
+        "cat": "mouse_click",
+        "gain": 0.82,
+        "note": "光标点击关注"
+      },
+      {
+        "frame": 852,
+        "cat": "coin_sparkle",
+        "gain": 0.84,
+        "note": "关注成功星爆"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "navLabel": "01 空间拆解",
+      "startFrame": 150,
+      "endFrame": 420,
+      "accentTone": "gold"
+    },
+    {
+      "id": "ch2",
+      "navLabel": "02 图景画廊",
+      "startFrame": 420,
+      "endFrame": 540,
+      "accentTone": "jade"
+    },
+    {
+      "id": "ch3",
+      "navLabel": "03 逻辑研判",
+      "startFrame": 540,
+      "endFrame": 765,
+      "accentTone": "vermilion"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0_open",
+      "module": "hookSplitDuel",
+      "startFrame": 0,
+      "endFrame": 150,
+      "inTransition": "none",
+      "outTransition": "materialWipe",
+      "primarySurface": "bronze",
+      "subtitleTone": "gold",
+      "impacts": [
+        {
+          "at": 62,
+          "power": 10,
+          "dur": 9
+        }
+      ],
+      "props": {
+        "eyebrow": "模板 7.0 · 反 PPT 开场钩子",
+        "title": "同一座城市 住起来差在哪",
+        "accentWord": "差在哪",
+        "leftBackdrop": {
+          "src": "images/demo-01.jpg",
+          "kind": "image",
+          "zoomFrom": 1.02,
+          "zoomTo": 1.08
+        },
+        "rightBackdrop": {
+          "src": "images/demo-02.jpg",
+          "kind": "image",
+          "zoomFrom": 1.02,
+          "zoomTo": 1.08
+        },
+        "leftTag": {
+          "at": 12,
+          "badge": "传统视角",
+          "title": "只看工地进度",
+          "surface": "vermilion"
+        },
+        "rightTag": {
+          "at": 36,
+          "badge": "清醒视角",
+          "title": "先看公园与光影",
+          "surface": "jade"
+        },
+        "verdictStamp": {
+          "at": 62,
+          "text": "反差拉满",
+          "variant": "gold"
+        }
+      }
+    },
+    {
+      "id": "s1_callout",
+      "module": "photoCalloutStage",
+      "startFrame": 150,
+      "endFrame": 285,
+      "inTransition": "materialWipe",
+      "outTransition": "cameraPush",
+      "primarySurface": "obsidian",
+      "subtitleTone": "gold",
+      "backdrop": {
+        "src": "images/demo-03.jpg",
+        "kind": "image",
+        "scrim": "topBottomSoft"
+      },
+      "props": {
+        "kicker": "动态光学靶点标图",
+        "title": "指着实景看清三处关键",
+        "accentWord": "三处关键",
+        "badge": "空间结构示意",
+        "callouts": [
+          {
+            "at": 172,
+            "x": 775,
+            "y": 615,
+            "labelX": 390,
+            "labelY": 420,
+            "label": "楼间距开阔",
+            "tone": "jade"
+          },
+          {
+            "at": 204,
+            "x": 1105,
+            "y": 645,
+            "labelX": 960,
+            "labelY": 790,
+            "label": "中轴绿化带",
+            "tone": "gold"
+          },
+          {
+            "at": 234,
+            "x": 1215,
+            "y": 495,
+            "labelX": 1580,
+            "labelY": 360,
+            "label": "南向采光面",
+            "tone": "teal"
+          }
+        ],
+        "summaryTag": {
+          "at": 252,
+          "text": "配图讲清细节 · 告别纯文字翻页",
+          "surface": "ivory",
+          "tone": "jade"
+        }
+      }
+    },
+    {
+      "id": "s2_pip",
+      "module": "pipSlideSheet",
+      "startFrame": 285,
+      "endFrame": 420,
+      "inTransition": "cameraPush",
+      "outTransition": "slideLeft",
+      "primarySurface": "ivory",
+      "subtitleTone": "gold",
+      "backdrop": {
+        "src": "images/demo-06.jpg",
+        "kind": "image",
+        "scrim": "warmDarkStage"
+      },
+      "props": {
+        "kicker": "电影级画中画拉焦分页",
+        "title": "底景让位 细节页立体滑入",
+        "accentWord": "立体滑入",
+        "side": "right",
+        "sheetAt": 308,
+        "sheetEyebrow": "SPATIAL DEPTH SHEET",
+        "sheetTitle": "板块筛选三要素",
+        "sheetSurface": "ivory",
+        "sheetImage": {
+          "src": "images/demo-05.jpg",
+          "kind": "image"
+        },
+        "metric": {
+          "value": "35%",
+          "label": "前 45 秒纯文字占比上限",
+          "tone": "vermilion"
+        },
+        "points": [
+          {
+            "at": 344,
+            "label": "配图先行 直击痛点",
+            "value": "5-8 张",
+            "tone": "jade"
+          },
+          {
+            "at": 374,
+            "label": "五赛道交错防重复",
+            "value": "零连撞",
+            "tone": "gold"
+          }
+        ],
+        "baseLabel": {
+          "at": 324,
+          "text": "底景自动侧移压暗 层次拉满",
+          "surface": "bronze"
+        }
+      }
+    },
+    {
+      "id": "s3_gallery",
+      "module": "accordionGallery",
+      "startFrame": 420,
+      "endFrame": 540,
+      "inTransition": "slideLeft",
+      "outTransition": "opticalZoomIn",
+      "primarySurface": "jade",
+      "subtitleTone": "jade",
+      "backdrop": {
+        "src": "ambient:emeraldNight",
+        "kind": "mg"
+      },
+      "props": {
+        "kicker": "手风琴多图画廊",
+        "title": "三张实景随口播丝滑展开",
+        "accentWord": "丝滑展开",
+        "items": [
+          {
+            "at": 426,
+            "num": "01",
+            "title": "产业楼群",
+            "sub": "判断核心就业与租赁需求",
+            "surface": "bronze",
+            "tone": "gold",
+            "image": {
+              "src": "images/demo-04.jpg",
+              "kind": "image"
+            }
+          },
+          {
+            "at": 466,
+            "num": "02",
+            "title": "居住社区",
+            "sub": "看清容积率与日常配套",
+            "surface": "jade",
+            "tone": "jade",
+            "image": {
+              "src": "images/demo-05.jpg",
+              "kind": "image"
+            }
+          },
+          {
+            "at": 500,
+            "num": "03",
+            "title": "现代天际",
+            "sub": "识别城市长期生长方向",
+            "surface": "obsidian",
+            "tone": "teal",
+            "image": {
+              "src": "images/demo-06.jpg",
+              "kind": "image"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4_gauge",
+      "module": "swissPressureGauge",
+      "startFrame": 540,
+      "endFrame": 660,
+      "inTransition": "opticalZoomIn",
+      "outTransition": "irisExpand",
+      "primarySurface": "bronze",
+      "subtitleTone": "vermilion",
+      "backdrop": {
+        "src": "ambient:duskGold",
+        "kind": "mg"
+      },
+      "props": {
+        "kicker": "180° 上半圆零压字表盘",
+        "title": "风险升温 指针绝不压住文字",
+        "accentWord": "零压字",
+        "bullets": [
+          {
+            "at": 556,
+            "label": "上半圆弧独立摆动区",
+            "surface": "obsidian",
+            "icon": "◈"
+          },
+          {
+            "at": 576,
+            "label": "揭晓前自带活体雷达扫描",
+            "surface": "bronze",
+            "icon": "◎"
+          },
+          {
+            "at": 602,
+            "label": "越过警戒线自动切红警示",
+            "surface": "vermilion",
+            "icon": "!"
+          }
+        ],
+        "gauge": {
+          "at": 552,
+          "peakAt": 602,
+          "header": "家庭月供承压评估（示意）",
+          "earlyStatus": "压力可控",
+          "peakStatus": "进入警戒区",
+          "subtext": "轴下独立铭牌 零重叠",
+          "baseRatio": 0.42,
+          "peakDelta": 0.44,
+          "illustrative": true
+        }
+      }
+    },
+    {
+      "id": "s5_flow",
+      "module": "causalArcFlow",
+      "startFrame": 660,
+      "endFrame": 765,
+      "inTransition": "irisExpand",
+      "outTransition": "opticalZoomOut",
+      "primarySurface": "obsidian",
+      "subtitleTone": "jade",
+      "backdrop": {
+        "src": "ambient:emeraldNight",
+        "kind": "mg"
+      },
+      "props": {
+        "kicker": "发光贝塞尔流光因果链",
+        "title": "一条弧线讲清去向与拦截",
+        "accentWord": "去向与拦截",
+        "leftNode": {
+          "at": 668,
+          "tag": "01 输入",
+          "title": "口播与文案",
+          "sub": "字幕 3.0 零漂移对轨",
+          "surface": "bronze"
+        },
+        "midNode": {
+          "at": 686,
+          "tag": "02 核心",
+          "title": "五赛道导演",
+          "sub": "配图与 MG 智能交替",
+          "surface": "ivory"
+        },
+        "rightNode": {
+          "at": 708,
+          "tag": "03 成品",
+          "title": "1080p 成片",
+          "sub": "广播级母带一键输出",
+          "surface": "jade"
+        },
+        "blockedBranch": {
+          "at": 698,
+          "label": "已拦截",
+          "reason": "连续居中标题 PPT 感"
+        },
+        "flowAt": 678
+      }
+    },
+    {
+      "id": "s6_outro",
+      "module": "ivoryMagazineOutro",
+      "startFrame": 765,
+      "endFrame": 900,
+      "inTransition": "opticalZoomOut",
+      "outTransition": "none",
+      "primarySurface": "ivory",
+      "lightSubtitle": true,
+      "subtitleTone": "vermilion",
+      "backdrop": {
+        "src": "ambient:lightIvory",
+        "kind": "mg",
+        "scrim": "lightOutro"
+      },
+      "props": {
+        "kicker": "TEMPLATE 7.0 · 激昂升华收尾",
+        "title": "用高级画面与节奏留住观众",
+        "accentWord": "留住观众",
+        "previewCard": {
+          "at": 776,
+          "title": "7.0 模板核心升级",
+          "badge": "开箱即用",
+          "items": [
+            {
+              "label": "30 款五赛道组件 彻底告别 PPT",
+              "surface": "bronze"
+            },
+            {
+              "label": "节奏开场 激昂片尾 24 类音效",
+              "surface": "jade"
+            }
+          ]
+        },
+        "likeButton": {
+          "at": 788,
+          "clickAt": 818,
+          "beforeLabel": "点赞收藏",
+          "afterLabel": "已点赞 支持"
+        },
+        "followButton": {
+          "at": 796,
+          "clickAt": 850,
+          "beforeLabel": "+ 关注不迷路",
+          "afterLabel": "✓ 已关注"
+        },
+        "closingNote": "拒绝千篇一律 · 让每一帧都讲清逻辑",
+        "summaryCard": {
+          "eyebrow": "CORE UPGRADE",
+          "quote": "少一页纯文字\n多十倍画面感",
+          "sub": "邦泰丝绒光影 × 五赛道反重复 × 字幕 3.0",
+          "points": [
+            "无人物通用片尾",
+            "16 项导演门禁",
+            "母带 -14 LUFS"
+          ],
+          "footerLabel": "EDITION 7.0"
+        }
+      }
+    }
+  ],
+  "captions": [
+    {
+      "id": 1,
+      "startFrame": 6,
+      "endFrame": 146,
+      "text": "开头直接斜切双图对决 配节奏音乐立刻抓人",
+      "hl": [
+        "斜切双图对决",
+        "节奏音乐"
+      ]
+    },
+    {
+      "id": 2,
+      "startFrame": 154,
+      "endFrame": 280,
+      "text": "定制配图配合光学靶点 指着画面讲清关键细节",
+      "hl": [
+        "光学靶点",
+        "关键细节"
+      ]
+    },
+    {
+      "id": 3,
+      "startFrame": 288,
+      "endFrame": 416,
+      "text": "电影级画中画拉焦分页 底层让位层次拉满",
+      "hl": [
+        "画中画拉焦分页"
+      ]
+    },
+    {
+      "id": 4,
+      "startFrame": 424,
+      "endFrame": 536,
+      "text": "手风琴多图画廊 随口播节奏依次丝滑展开",
+      "hl": [
+        "手风琴多图画廊"
+      ]
+    },
+    {
+      "id": 5,
+      "startFrame": 544,
+      "endFrame": 656,
+      "text": "180度上半圆精密表盘 指针数学级零压字",
+      "hl": [
+        "180度",
+        "零压字"
+      ]
+    },
+    {
+      "id": 6,
+      "startFrame": 664,
+      "endFrame": 760,
+      "text": "五赛道反重复导演引擎 自动拦截PPT堆砌",
+      "hl": [
+        "五赛道反重复"
+      ]
+    },
+    {
+      "id": 7,
+      "startFrame": 770,
+      "endFrame": 894,
+      "text": "激昂片尾升华收束 点赞关注开启7.0创作",
+      "hl": [
+        "激昂片尾",
+        "点赞关注"
+      ]
+    }
+  ]
+}

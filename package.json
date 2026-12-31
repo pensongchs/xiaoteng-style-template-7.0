@@ -1,0 +1,37 @@
+{
+  "name": "xiaoteng-style-template-7-0",
+  "private": true,
+  "type": "module",
+  "version": "7.0.0",
+  "description": "小滕视频风格7.0模板：反PPT五赛道反重复引擎＋30款邦泰丝绒光影与多图MG模块＋按文案多生图＋律动开场与激昂升华片尾＋融合字幕3.0的单音频成片模板",
+  "scripts": {
+    "install:skills": "node scripts/install-skills.mjs",
+    "setup": "node scripts/setup.mjs",
+    "setup:whisper": "node scripts/setup.mjs --whisper",
+    "align": "node scripts/align.mjs",
+    "test": "node --test scripts/sync.test.mjs scripts/media.test.mjs scripts/plan-check.test.mjs",
+    "captions": "node scripts/prepare.mjs",
+    "media:approve": "node scripts/review-media.mjs",
+    "fetch:media": "node scripts/fetch-media.mjs",
+    "build:audio": "node scripts/build-audio.mjs",
+    "plan:check": "node scripts/plan-check.mjs",
+    "stills": "node scripts/render-stills.mjs",
+    "render": "node scripts/render.mjs",
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.484",
+    "@remotion/cli": "4.0.484",
+    "@remotion/install-whisper-cpp": "4.0.484",
+    "@remotion/renderer": "4.0.484",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}
